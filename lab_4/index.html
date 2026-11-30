@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабораторна робота №4</title>
+</head>
+<body>
+  <h1>Моя перша HTML-форма</h1>
+
+  <form action="https://httpbin.org/get" method="get">
+    <div>
+      <label for="user-name">Ім'я:</label>
+      <input type="text" id="user-name" name="user_name" required />
+    </div>
+
+    <br />
+
+    <div>
+      <label>
+        Дата народження:
+        <input type="date" name="user_birthdate" />
+      </label>
+    </div>
+
+    <br />
+
+    <div>
+      <label for="user-email">Імейл:</label>
+      <input type="email" id="user-email" name="user_email" />
+    </div>
+
+    <br />
+
+    <fieldset>
+      <legend>Ваші улюблені напої?</legend>
+      <label><input type="checkbox" name="favorite_drinks" value="coffee" /> Кава</label><br />
+      <label><input type="checkbox" name="favorite_drinks" value="tea" /> Чай</label><br />
+      <label><input type="checkbox" name="favorite_drinks" value="juice" /> Сік</label><br />
+      <label><input type="checkbox" name="favorite_drinks" value="water" /> Вода</label>
+    </fieldset>
+
+    <br />
+
+    <fieldset>
+      <legend>Моя національність</legend>
+      <label><input type="radio" name="nationality" value="ukrainian" /> Українець / Українка</label><br />
+      <label><input type="radio" name="nationality" value="czech" /> Чех / Чешка</label><br />
+      <label><input type="radio" name="nationality" value="other" /> Інша</label>
+    </fieldset>
+
+    <br />
+
+    <div>
+      <label for="user-message">Повідомлення:</label><br />
+      <textarea id="user-message" name="user_message" rows="4" cols="40"></textarea>
+    </div>
+
+    <br />
+
+    <div>
+      <button type="submit">Надіслати</button>
+      <button type="reset">Очистити</button>
+    </div>
+  </form>
+
+  <hr />
+
+  <picture>
+    <source media="(max-width: 467px)" srcset="https://picsum.photos/300/500" />
+    <img src="https://picsum.photos/1000/400" alt="Демонстраційне зображення" />
+  </picture>
+</body>
+</html>
