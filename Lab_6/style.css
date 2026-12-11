@@ -1,0 +1,81 @@
+/* 1. Шрифт serif, 14px, міжрядковий інтервал 1.25, колір #777 */
+body {
+  font-family: serif;
+  font-size: 14px;
+  line-height: 1.25;
+  color: #777;
+}
+
+/* 2. Для всіх вкладених списків — курсивний жирний шрифт */
+ul ul {
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* 3. Заголовки: шрифт 'Cormorant Infant' (підстраховка serif), міжлітерний 0.5px, колір чорний, кожне слово з великої літери */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Infant', serif;
+  letter-spacing: 0.5px;
+  color: #000;
+  text-transform: capitalize;
+}
+
+/* 4. Заголовки першого рівня — 32px */
+h1 {
+  font-size: 32px;
+}
+
+/* 5. Заголовки другого рівня — 26px */
+h2 {
+  font-size: 26px;
+}
+
+/* 6. Для другого абзацу за класом — подвійний міжрядковий інтервал */
+.double-line {
+  line-height: 2;
+}
+
+/* 7, 8, 9, 10. Блок .mail-box та поведінка посилання пошти всередині нього */
+.mail-box {
+  width: 150px;
+  background-color: #E3FFF6;
+  border: 5px solid #C2E4C2;
+  padding: 5px 20px;
+  box-sizing: border-box;
+}
+
+.mail-box a {
+  display: block;
+  overflow-wrap: break-word;
+  word-break: break-all;
+}
+
+/* 11. Усі абзаци вирівняні по ширині */
+p {
+  text-align: justify;
+}
+
+/* 12, 13. Список .our-adv: фон, відступи, колір тексту, масштабування та центрування фону */
+.our-adv {
+  background-image: url('http://picsum.photos/id/357/700/400?blur=5');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding-top: 30px;
+  padding-bottom: 60px;
+  color: #fff;
+  font-size: 16px;
+}
+
+/* 14. Заголовки h2: верхній відступ 60px, нижній 0px */
+h2 {
+  margin-top: 60px;
+  margin-bottom: 0;
+}
+
+/* Службові стилі для лінійки .ruler */
+.ruler {
+  width: 150px;
+  background-color: lime;
+  text-align: center;
+}
