@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.addresses-wrapper {
+  padding: 20px;
+}
+
+.addresses-wrapper::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.address {
+  position: relative;
+  float: left;
+  width: 32%;
+  margin: 1%;
+  padding: 40px 20px;
+  border-radius: 10px;
+  font-style: normal;
+  background-color: #FFE4C4;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.addresses-wrapper .address:nth-child(3n + 1) {
+  margin-left: 0;
+  background-color: #F0FFC1;
+}
+
+.addresses-wrapper .address:nth-child(3n) {
+  margin-right: 0;
+  background-color: #B6FFDA;
+}
+
+.addresses-wrapper .address:hover {
+  background-color: #F3F3F3;
+}
+
+.address_icon {
+  float: left;
+  width: 70px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.address_header {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.address.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 10px;
+  background-color: #FF8E50;
+  color: #fff;
+  text-decoration: none;
+  font-size: 36px;
+  line-height: 20px;
+  font-weight: bold;
+  border-radius: 0 10px 0 10px;
+  box-shadow: none;
+}
+
+.address.delete-btn:hover {
+  background-color: #FFD050;
+}
+
+.address.status,
+.address_status {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 32px;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+@media (max-width: 767px) {
+  .addresses-wrapper .address,
+  .addresses-wrapper .address:nth-child(3n + 1),
+  .addresses-wrapper .address:nth-child(3n) {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+}
