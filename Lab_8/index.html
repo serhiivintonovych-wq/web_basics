@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабораторна робота №8</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      padding: 24px;
+    }
+    body.dark {
+      background-color: #181818;
+      color: #f5f5f5;
+    }
+    .field { margin-bottom: 12px; }
+    label { display: block; margin-bottom: 4px; }
+    input { padding: 6px 8px; font-size: 14px; }
+    .error { color: #d93025; font-size: 13px; margin-top: 4px; }
+    .ok { color: #188038; font-size: 14px; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <button id="themeBtn" type="button">Змінити тему</button>
+
+  <form id="myForm" novalidate style="margin-top: 20px;">
+    <div class="field">
+      <label for="nameInput">Ім'я</label>
+      <input id="nameInput" type="text" placeholder="Введіть ім'я" />
+      <div id="nameErr" class="error"></div>
+    </div>
+
+    <div class="field">
+      <label for="emailInput">Email</label>
+      <input id="emailInput" type="email" placeholder="name@example.com" />
+      <div id="emailErr" class="error"></div>
+    </div>
+
+    <button type="submit">Перевірити</button>
+    <div id="formOk" class="ok"></div>
+  </form>
+
+  <script>
+    // 1. Тема
+    document.getElementById("themeBtn").onclick = function () {
+      document.body.classList.toggle("dark");
+    };
+
+    // 2. Валідація форми
+    document.getElementById("myForm").onsubmit = function (e) {
+      e.preventDefault();
+      const nameVal = document.getElementById("nameInput").value.trim();
+      const emailVal = document.getElementById("emailInput").value.trim();
+      const nameErr = document.getElementById("nameErr");
+      const emailErr = document.getElementById("emailErr");
+      const formOk = document.getElementById("formOk");
+
+      nameErr.textContent = "";
+      emailErr.textContent = "";
+      formOk.textContent = "";
+
+      let ok = true;
+      if (nameVal.length < 2) {
+        nameErr.textContent = "Введіть ім'я (мінімум 2 символи).";
+        ok = false;
+      }
+      if (!emailVal.includes("@") || !emailVal.includes(".")) {
+        emailErr.textContent = "Введіть коректний email.";
+        ok = false;
+      }
+      if (ok) {
+        formOk.textContent = "Форму заповнено правильно!";
+      }
+    };
+
+    // 3. Завдання з a та b (вихідний код -> 1)
+    var a = 1;
+    function b() {
+      a = 10;
+      return;
+      function a() {}
+    }
+    b();
+    console.log("Вихідний код (1):", a);
+
+    // 4. Виправлений варіант -> 10
+    var aFixed = 1;
+    function bFixed() {
+      aFixed = 10;
+      return;
+    }
+    bFixed();
+    console.log("Виправлений код (10):", aFixed);
+
+    // 5. Оператори
+    let x = 5;
+    console.log("Унарний мінус:", -x);
+    console.log("Унарний плюс:", +"15");
+    console.log("Логічне НЕ:", !true);
+    x++;
+    console.log("Інкремент:", x);
+    console.log("Додавання:", 8 + 4);
+    console.log("Остача:", 10 % 3);
+    console.log("Більше:", 10 > 3);
+    console.log("Логічне І:", true && false);
+    let age = 17;
+    console.log("Тернарний:", age >= 18 ? "Доступно" : "Недоступно");
+
+    // 6. concat()
+    const s1 = "Нехай завжди буде сонце,\n";
+    const s2 = "Нехай завжди буде небо,\n";
+    const s3 = "Нехай завжди буде мама,\n";
+    const s4 = "Нехай завжди буду я.";
+    console.log(s1.concat(s2, s3, s4));
+  </script>
+</body>
+</html>
