@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лабораторна робота № 10 — Представлення власного проєкту</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snowCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">MyProject</a>
+      <button id="menuToggle" class="menu-btn" type="button" aria-label="Меню">☰</button>
+      <nav id="navMenu" class="nav">
+        <a href="#features">Можливості</a>
+        <a href="#about">Про проєкт</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Представлення власного проєкту</h1>
+        <p>Адаптивний лендінг на HTML, CSS та JavaScript з анімованим новорічним фоном і подіями через <code>addEventListener</code>.</p>
+        <button id="demoBtn" class="btn" type="button">Перевірити інтерактив</button>
+        <p id="demoOutput" class="demo-output"></p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Ключові можливості</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Адаптивна верстка</h3>
+            <p>Коректне відображення на мобільних пристроях, планшетах і десктопах.</p>
+          </article>
+          <article class="card">
+            <h3>Анімований фон</h3>
+            <p>Плавний рух сніжинок і святкових вогників на HTML5 Canvas.</p>
+          </article>
+          <article class="card">
+            <h3>JS-інтерактивність</h3>
+            <p>Обробка кліків та відправки форми через <code>addEventListener</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <h2>Про проєкт</h2>
+        <p>Сторінку розроблено в межах лабораторної роботи № 10 «Представлення власного проєкту».</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Зворотний зв'язок</h2>
+        <form id="contactForm" class="form">
+          <input id="nameInput" type="text" placeholder="Ваше ім'я" required />
+          <input id="emailInput" type="email" placeholder="Ваш email" required />
+          <button class="btn" type="submit">Надіслати</button>
+        </form>
+        <p id="formStatus" class="form-status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Лабораторна робота № 10 • Основи веб-розробки</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
